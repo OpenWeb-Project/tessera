@@ -107,7 +107,7 @@ export function AppShell({ children }: { children: ReactNode }) {
     A.setMobileNav(false);
   }, [pathname]);
 
-  // Demo-only build: everyone works in the browser-local workspaces, no sign-in.
+  // Browser-local build: everyone works in the browser-local workspaces, no sign-in.
   useEffect(() => {
     if (hydrated && !useT.getState().workspaces[workspaceId]) {
       if (useT.getState().workspaces["ws-demo"]) A.switchWorkspace("ws-demo");
@@ -532,7 +532,7 @@ function WorkspaceSwitcher() {
                 void navigate({ to: "/" });
               }}
             >
-              Reset demo data
+              Restore sample data
             </DropdownMenuItem>
           )}
           <DropdownMenuItem
@@ -742,7 +742,7 @@ function DemoBanner() {
   return (
     <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 border-b bg-accent px-3 py-1 text-[12px]">
       <span className="text-center">
-        <b>Open source demo</b> — everything is saved in this browser only.
+        <b>Open source workspace</b> — everything is saved in this browser only.
       </span>
       <a
         href={REPO_URL}
@@ -770,7 +770,7 @@ function DemoBanner() {
           void navigate({ to: "/" });
         }}
       >
-        Reset demo data
+        Restore sample data
       </button>
     </div>
   );
@@ -790,7 +790,7 @@ function AccountMenu() {
           <div className="text-[11px] font-normal text-muted-foreground">{me?.role}</div>
         </DropdownMenuLabel>
         <DropdownMenuSeparator />
-        <DropdownMenuLabel className="text-[11px] font-normal text-muted-foreground">Switch demo user</DropdownMenuLabel>
+        <DropdownMenuLabel className="text-[11px] font-normal text-muted-foreground">Switch sample person</DropdownMenuLabel>
         {USERS.filter((u) => !u.id.startsWith("u:")).map((u) => (
           <DropdownMenuItem key={u.id} onSelect={() => A.setUser(u.id)}>
             <Avatar userId={u.id} size={18} />
@@ -800,7 +800,7 @@ function AccountMenu() {
         ))}
         <DropdownMenuSeparator />
         <p className="px-2 py-1.5 text-[11px] text-muted-foreground">
-          Demo people are sample data. There are no accounts in this demo.
+          These are sample people. This workspace has no accounts.
         </p>
       </DropdownMenuContent>
     </DropdownMenu>

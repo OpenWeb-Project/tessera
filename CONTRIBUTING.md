@@ -1,6 +1,6 @@
 # Contributing to Tessera
 
-Thanks for helping improve Tessera. This repository is a browser-persisted demo;
+Thanks for helping improve Tessera. This repository is a browser-persisted workspace;
 keep the default experience usable without accounts, API keys, or a backend.
 
 ## Local development

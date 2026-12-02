@@ -109,7 +109,7 @@
   "bugs": {
     "url": "https://github.com/OpenWeb-Project/tessera/issues"
   },
-  "homepage": "https://github.com/OpenWeb-Project/tessera#readme",
+  "homepage": "https://tessera.openweb.co.nz/",
   "version": "0.1.0",
-  "description": "An open-source issue tracker, planning, and documentation workspace with a browser-persisted demo."
+  "description": "Open-source issue tracking, project planning, documentation and knowledge management."
 }

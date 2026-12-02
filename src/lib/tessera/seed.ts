@@ -880,7 +880,7 @@ export function makeDemoWorkspace(now: number = Date.now()): Workspace {
 
   return {
     id: "ws-demo",
-    name: "Demo workspace",
+    name: "Product workspace",
     projects,
     sprints,
     issues,

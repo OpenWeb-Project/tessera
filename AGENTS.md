@@ -48,10 +48,10 @@ use the editor.
 
 - Signed-in "New workspace" defaults to creating a cloud workspace via `tessera_create_workspace` (browser-only stays an option); the switcher lists unopened account workspaces from `useCloud.remote`, and removing a cloud workspace only drops the local cache since there is no server delete.
 - Workspace invites are email-keyed rows that owners manage through security-definer functions; invitees join via `tessera_accept_invites` (confirmed email only) on sign-in, and co-member profiles are read only through member-gated `tessera_workspace_people`, never by widening profile RLS.
-- Signed-in accounts act as a person with id `u:<auth uuid>` added to the shared people list at runtime (seed `setAccountUser`), so tracker records attribute to the real profile; demo people remain for signed-out use.
-- Tracker pages are gated client-side in AppShell via the pure `gate()` in src/lib/tessera/gate.ts (signed-out → /auth unless the session demo flag is set; signed-in without a profile name → /onboarding), because all tracker state is client-only and hydrates in the shell.
+- Signed-in accounts act as a person with id `u:<auth uuid>` added to the shared people list at runtime (seed `setAccountUser`), so tracker records attribute to the real profile; sample people remain for signed-out use.
+- Tracker pages are gated client-side in AppShell via the pure `gate()` in src/lib/tessera/gate.ts (signed-out → /auth unless the session sample-workspace flag is set; signed-in without a profile name → /onboarding), because all tracker state is client-only and hydrates in the shell.
 - Runtime logos share the browser-safe Brand module and account surfaces share AuthBrandFrame; static SVGs mirror its geometry so all placements remain consistent without raster scaling.
 - Leaf social metadata uses the shared seo helper and the uploaded banner pointer; root metadata never supplies a social image so leaf previews remain explicit.
 
-## Demo-only open source build
-- The app runs demo-only with no sign-in: AppShell never gates, /auth, /cloud, /onboarding and /reset-password redirect to /, the cloud sync is not started and the recurring cron endpoint returns 410, because the project is being released as an open source demo that must run without any backend. Cloud modules remain in src/lib/tessera/cloud as unused reference code; the repo link lives in src/lib/tessera/demo.ts.
+## Browser-local open source build
+- The app runs locally with no sign-in: AppShell never gates, /auth, /cloud, /onboarding and /reset-password redirect to /, the cloud sync is not started and the recurring cron endpoint returns 410, because the project is being released as an open source platform that must run without any backend. Cloud modules remain in src/lib/tessera/cloud as unused reference code; the repo link lives in src/lib/tessera/demo.ts.
