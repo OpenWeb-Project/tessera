@@ -44,7 +44,7 @@ import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { A, useT, useUserId, useWs, userById } from "@/lib/tessera/store";
 import { USERS } from "@/lib/tessera/seed";
-import { REPO_URL } from "@/lib/tessera/demo";
+import { OPENWEB_URL, REPO_URL } from "@/lib/tessera/demo";
 import { Avatar, Confirm, Logo, TypeIcon } from "./primitives";
 import { PageTree } from "./PageTree";
 import { IssueDetail } from "./IssueDetail";
@@ -741,11 +741,26 @@ function DemoBanner() {
   const navigate = useNavigate();
   return (
     <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 border-b bg-accent px-3 py-1 text-[12px]">
-      <span>
+      <span className="text-center">
         <b>Open source demo</b> — everything is saved in this browser only.
       </span>
-      <a href={REPO_URL} target="_blank" rel="noreferrer" className="font-medium text-primary hover:underline">
+      <a
+        href={REPO_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Get the code on GitHub (opens in a new tab)"
+        className="font-medium text-primary hover:underline"
+      >
         Get the code
+      </a>
+      <a
+        href={OPENWEB_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Back to OpenWeb (opens in a new tab)"
+        className="text-muted-foreground hover:text-foreground hover:underline"
+      >
+        Back to OpenWeb
       </a>
       <button
         type="button"
