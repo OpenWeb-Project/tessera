@@ -1,0 +1,55 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1795343366994,
+      "tag": "0000_tessera_cloud_workspaces",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1795343477727,
+      "tag": "0001_tessera_hosted_automation",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1795344218872,
+      "tag": "0002_tessera_recurring_server_schedule",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1795346461323,
+      "tag": "0003_server_derived_proposal_decisions",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1795348369256,
+      "tag": "0004_user_profiles",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1795408382932,
+      "tag": "0005_profile_name_from_signup",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1795409056874,
+      "tag": "0006_workspace_invites_and_people",
+      "breakpoints": true
+    }
+  ]
+}
