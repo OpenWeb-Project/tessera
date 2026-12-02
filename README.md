@@ -1,5 +1,9 @@
 <div align="center">
 
+<a href="https://tessera.openweb.co.nz/">
+  <img src="public/brand/tessera-app-icon.svg" alt="Tessera logo" width="104" height="104">
+</a>
+
 # Tessera
 
 **Delivery, issues, and knowledge in one workspace.**
